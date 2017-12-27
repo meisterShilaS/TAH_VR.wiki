@@ -6,3 +6,5 @@
   * https://developers.google.com/google-apps/calendar/overview# 
 ### Google VR 
   * https://developers.google.com/vr/
+### IFTTT Platform
+  * https://platform.ifttt.com/docs/api_reference
