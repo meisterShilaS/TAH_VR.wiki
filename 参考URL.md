@@ -8,3 +8,5 @@
   * https://developers.google.com/vr/
 ### IFTTT Platform
   * https://platform.ifttt.com/docs/api_reference
+### Android端末から通知を取得
+  * https://qiita.com/shim0mura/items/097f6e0cfe091615ea7e
