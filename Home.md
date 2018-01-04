@@ -28,7 +28,7 @@
     * google calenderと連携
     * SNSと連携？
     * 天気を取得
-    * IFTTTと連携
+    * IFTTTと連携（端末の通知情報を取得）
   * ver3.0
     * AI実装？
 
