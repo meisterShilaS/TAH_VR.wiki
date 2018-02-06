@@ -10,6 +10,8 @@
   * https://platform.ifttt.com/docs/api_reference
 ### Android端末から通知を取得
   * https://qiita.com/shim0mura/items/097f6e0cfe091615ea7e
+### Android API
+  * https://developer.android.com/about/versions/marshmallow/android-6.0.html?hl=ja
 
 ## 音声認識系
 ### Unity製Androidアプリで音声認識をする方法
